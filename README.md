@@ -8,9 +8,9 @@ This project investigates how uncertainty in demand affects food procurement and
 
 ## Code and results
 
-The Jupyter notebook contains the models, computational experiments and sensitivity analysis. The datasets, numerical results and figures are included in the repository.
+The Jupyter notebook contains the models, computational experiments and sensitivity analysis. Input datasets are in `data/`, numerical results in `results/`, and plots in `figures/`.
 
-To reproduce the experiments, install the dependencies in `requirements.txt`, keep the input datasets alongside the notebook (or upload them to Colab), and run the cells in order using your own Gurobi license.
+To reproduce the experiments, install the dependencies in `requirements.txt`, run the notebook from the repository root with the datasets in `data/` (or upload both datasets to Colab), and run the cells in order using your own Gurobi license.
 
 ## References
 
